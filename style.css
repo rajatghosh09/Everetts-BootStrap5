@@ -1,0 +1,310 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-blue: #001F51;
+    --nac-active-red: #940F14;
+    --primary-white: #FFFFFF;
+    --primary-red: #D00000;
+    --primary-black: #000000;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: var(--primary-black);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.nav {
+    background-color: var(--primary-white);
+}
+
+.brand-logo {
+    max-width: 208px;
+    display: block;
+}
+
+.links {
+    color: var(--primary-blue);
+}
+
+.links:hover {
+    color: var(--primary-red);
+}
+
+.nav-btn {
+    background-color: var(--primary-blue);
+    color: var(--primary-white);
+}
+
+.nav-btn:hover {
+    border: 1.5px solid var(--primary-blue);
+    color: var(--primary-red);
+}
+
+
+
+/* banner */
+.banner {
+    position: relative;
+    width: 100%;
+    min-height: 600px;
+    /* min-height: 100vh; */
+    background: url("images/banner.png") no-repeat;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+}
+
+.left-banner-content h1 {
+    font-size: 100px;
+    line-height: 1;
+    font-weight: 300;
+    font-family: "Inter", sans-serif;
+    color: var(--primary-blue);
+    /* margin-bottom: 25px; */
+}
+
+.red {
+    /* display: inline-block; */
+    font-size: 100px;
+    color: var(--primary-red);
+    font-style: italic;
+    font-weight: 600;
+}
+
+.left-banner-content p {
+    color: var(--primary-blue);
+    font-size: 18px;
+    line-height: 1.5;
+    max-width: 570px;
+    margin-bottom: 30px;
+}
+
+.cmn-btn .btn {
+    display: inline-block;
+    /* display: block; */
+    background-color: var(--primary-red);
+    color: var(--primary-white);
+    padding: 13px 42px;
+    border-radius: 8px;
+    transition: 0.5s all ease-in-out;
+}
+
+.cmn-btn .btn:hover {
+    transform: scale(1.05);
+    /* color: var(--primary-blue); */
+}
+
+.form-content {
+    width: 468px;
+    height: 477px;
+    background-color: var(--primary-white);
+    color: var(--primary-black);
+    border-radius: 18px;
+    /* display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center; */
+}
+
+.h4-title {
+    /* padding: 0 30px; */
+    /* margin-bottom: 40px; */
+    font-size: 24px;
+    font-family: "Inter", sans-serif;
+    color: var(--primary-blue);
+}
+
+.form-btn a {
+    background-color: var(--primary-red);
+    color: var(--primary-white);
+    border-radius: 5px;
+    font-size: 18px;
+}
+
+.form-btn a:hover {
+    background-color: var(--primary-white);
+    outline: 1.5px solid var(--primary-red);
+    color: var(--primary-red);
+}
+
+
+/* about */
+.about {
+    position: relative;
+    width: 100%;
+    min-height: 705px;
+    background-color: var(--primary-white);
+    padding: 80px 0;
+}
+
+
+.about-heading {
+    font-size: 50px;
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    line-height: 1.8;
+}
+
+.about-heading .red {
+    font-size: 50px;
+}
+
+.about-content p {
+    font-size: 18px;
+    line-height: 1.5;
+    /* margin-bottom: 30px; */
+}
+
+.about .cmn-btn a,
+.loan-product .cmn-btn a {
+    background-color: var(--primary-blue);
+    color: var(--primary-white);
+}
+
+/* loan-product */
+.loan-product {
+    position: relative;
+    width: 100%;
+    min-height: 800px;
+    padding: 80px 0;
+    background-color: #F3F3F3;
+}
+
+.loan-product-heading,
+.loan-product-heading .red {
+    font-size: 50px;
+    font-family: "Inter", sans-serif;
+    margin-bottom: 35px;
+}
+
+.loan-product p {
+    max-width: 770px;
+    color: var(--primary-black);
+    font-size: 18px;
+}
+
+.product-content {
+    background-color: var(--primary-white);
+    color: var(--primary-blue);
+    width: 370px;
+    height: 412px;
+}
+
+.loan-card-text {
+    font-size: 23px;
+    font-weight: 600;
+    font-family: "Inter", sans-serif;
+}
+
+
+.footer {
+    width: 100%;
+    min-height: 250px;
+    background: url("images/footerimg.png") no-repeat;
+    background-size: cover;
+    background-position: center;
+    color: var(--primary-white);
+}
+
+.footer::before {
+    position: absolute;
+    content: "";
+    background: var(--primary-blue);
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    opacity: 0.9;
+}
+
+.footer-brand-logo a {
+    max-width: 312px;
+    display: block;
+}
+
+
+@media (max-width:767px) {
+
+    .left-banner-content h1,
+    .red {
+        font-size: 70px;
+    }
+
+    .left-banner-content p,
+    .about-content p,
+    .loan-product p {
+        font-size: 15px;
+    }
+
+}
+
+@media (max-width:575px) {
+
+    .left-banner-content h1,
+    .red,
+    .about-heading,
+    .about-heading .red,
+    .loan-product-heading,
+    .loan-product-heading .red {
+        font-size: 42px;
+    }
+
+    .left-banner-content p,
+    .about-content p,
+    .loan-product p {
+        font-size: 13px;
+    }
+
+    .h4-title {
+        font-size: 20px;
+    }
+
+    .loan-card-text {
+        font-size: 20px;
+    }
+
+    .copyright {
+        font-size: 12px;
+    }
+}
+
+
+@media (max-width:475px) {
+
+    .left-banner-content h1,
+    .red,
+    .about-heading,
+    .about-heading .red,
+    .loan-product-heading,
+    .loan-product-heading .red {
+        font-size: 33px;
+    }
+}
+
+@media (max-width:375px) {
+    .product-content {
+        width: 345px;
+        height: 385px;
+    }
+
+    .copyright {
+        font-size: 8px;
+    }
+}
